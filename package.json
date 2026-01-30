@@ -1,0 +1,13 @@
+{
+  "name": "cpf-validator-azure",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Azure Functions (Serverless) microservice to validate Brazilian CPF numbers via HTTP.",
+  "main": "src/functions/index.js",
+  "scripts": {
+    "start": "func start",
+    "lint": "node -c src/functions/validateCPF.js",
+    "test": "node -e \"const onlyDigits=v=>String(v).replace(/\\D/g,''); console.log('Example:', onlyDigits('529.982.247-25'));\""
+  },
+  "license": "MIT"
+}
